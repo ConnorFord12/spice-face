@@ -1,0 +1,6 @@
+{
+  "name": "SIRENS",
+  "fps": 10,
+  "count": 232,
+  "frame_url_template": "/assets/SIRENS/{frame:04d}.jpg"
+}

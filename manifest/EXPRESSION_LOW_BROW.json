@@ -1,0 +1,6 @@
+{
+  "name": "EXPRESSION_LOW_BROW",
+  "fps": 10,
+  "count": 122,
+  "frame_url_template": "/assets/EXPRESSION_LOW_BROW/{frame:04d}.jpg"
+}

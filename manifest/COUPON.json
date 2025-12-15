@@ -1,0 +1,6 @@
+{
+  "name": "COUPON",
+  "fps": 10,
+  "count": 450,
+  "frame_url_template": "/assets/COUPON/{frame:04d}.jpg"
+}

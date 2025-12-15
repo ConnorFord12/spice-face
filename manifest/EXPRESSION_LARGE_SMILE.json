@@ -1,0 +1,6 @@
+{
+  "name": "EXPRESSION_LARGE_SMILE",
+  "fps": 10,
+  "count": 97,
+  "frame_url_template": "/assets/EXPRESSION_LARGE_SMILE/{frame:04d}.jpg"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "LOOK_SLIGHT_DOWN",
+  "fps": 10,
+  "count": 97,
+  "frame_url_template": "/assets/LOOK_SLIGHT_DOWN/{frame:04d}.jpg"
+}

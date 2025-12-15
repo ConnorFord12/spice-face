@@ -1,0 +1,6 @@
+{
+  "name": "EXPRESSION_NOD_SMALL",
+  "fps": 10,
+  "count": 150,
+  "frame_url_template": "/assets/EXPRESSION_NOD_SMALL/{frame:04d}.jpg"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "EXPRESSION_DOLLARS",
+  "fps": 10,
+  "count": 124,
+  "frame_url_template": "/assets/EXPRESSION_DOLLARS/{frame:04d}.jpg"
+}

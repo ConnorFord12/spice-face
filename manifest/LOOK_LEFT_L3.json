@@ -1,0 +1,6 @@
+{
+  "name": "LOOK_LEFT_L3",
+  "fps": 10,
+  "count": 232,
+  "frame_url_template": "/assets/LOOK_LEFT_L3/{frame:04d}.jpg"
+}

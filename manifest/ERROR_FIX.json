@@ -1,0 +1,6 @@
+{
+  "name": "ERROR_FIX",
+  "fps": 10,
+  "count": 50,
+  "frame_url_template": "/assets/ERROR_FIX/{frame:04d}.jpg"
+}

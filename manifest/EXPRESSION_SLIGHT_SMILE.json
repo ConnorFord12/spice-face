@@ -1,0 +1,6 @@
+{
+  "name": "EXPRESSION_SLIGHT_SMILE",
+  "fps": 10,
+  "count": 64,
+  "frame_url_template": "/assets/EXPRESSION_SLIGHT_SMILE/{frame:04d}.jpg"
+}

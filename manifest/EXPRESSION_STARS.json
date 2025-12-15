@@ -1,0 +1,6 @@
+{
+  "name": "EXPRESSION_STARS",
+  "fps": 10,
+  "count": 137,
+  "frame_url_template": "/assets/EXPRESSION_STARS/{frame:04d}.jpg"
+}

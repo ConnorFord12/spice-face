@@ -1,0 +1,244 @@
+{
+  "anims": [
+    {
+      "name": "BASE",
+      "fps": 10,
+      "count": 1,
+      "frame_url_template": "/assets/BASE/{frame:04d}.jpg"
+    },
+    {
+      "name": "CONFETTI_DOLLAR",
+      "fps": 10,
+      "count": 124,
+      "frame_url_template": "/assets/CONFETTI_DOLLAR/{frame:04d}.jpg"
+    },
+    {
+      "name": "CONFETTI_HEART",
+      "fps": 10,
+      "count": 111,
+      "frame_url_template": "/assets/CONFETTI_HEART/{frame:04d}.jpg"
+    },
+    {
+      "name": "CONFETTI_STARS",
+      "fps": 10,
+      "count": 229,
+      "frame_url_template": "/assets/CONFETTI_STARS/{frame:04d}.jpg"
+    },
+    {
+      "name": "COUPON",
+      "fps": 10,
+      "count": 450,
+      "frame_url_template": "/assets/COUPON/{frame:04d}.jpg"
+    },
+    {
+      "name": "CROWN_SMILE",
+      "fps": 10,
+      "count": 230,
+      "frame_url_template": "/assets/CROWN_SMILE/{frame:04d}.jpg"
+    },
+    {
+      "name": "ERROR_FIX",
+      "fps": 10,
+      "count": 50,
+      "frame_url_template": "/assets/ERROR_FIX/{frame:04d}.jpg"
+    },
+    {
+      "name": "ERROR_START",
+      "fps": 10,
+      "count": 63,
+      "frame_url_template": "/assets/ERROR_START/{frame:04d}.jpg"
+    },
+    {
+      "name": "EXPRESSION_BLINK",
+      "fps": 10,
+      "count": 47,
+      "frame_url_template": "/assets/EXPRESSION_BLINK/{frame:04d}.jpg"
+    },
+    {
+      "name": "EXPRESSION_CONFETTI",
+      "fps": 10,
+      "count": 143,
+      "frame_url_template": "/assets/EXPRESSION_CONFETTI/{frame:04d}.jpg"
+    },
+    {
+      "name": "EXPRESSION_DOLLARS",
+      "fps": 10,
+      "count": 124,
+      "frame_url_template": "/assets/EXPRESSION_DOLLARS/{frame:04d}.jpg"
+    },
+    {
+      "name": "EXPRESSION_HEARTS",
+      "fps": 10,
+      "count": 156,
+      "frame_url_template": "/assets/EXPRESSION_HEARTS/{frame:04d}.jpg"
+    },
+    {
+      "name": "EXPRESSION_LARGE_SMILE",
+      "fps": 10,
+      "count": 97,
+      "frame_url_template": "/assets/EXPRESSION_LARGE_SMILE/{frame:04d}.jpg"
+    },
+    {
+      "name": "EXPRESSION_LOW_BROW",
+      "fps": 10,
+      "count": 122,
+      "frame_url_template": "/assets/EXPRESSION_LOW_BROW/{frame:04d}.jpg"
+    },
+    {
+      "name": "EXPRESSION_NOD_SMALL",
+      "fps": 10,
+      "count": 150,
+      "frame_url_template": "/assets/EXPRESSION_NOD_SMALL/{frame:04d}.jpg"
+    },
+    {
+      "name": "EXPRESSION_SHOCKED",
+      "fps": 10,
+      "count": 88,
+      "frame_url_template": "/assets/EXPRESSION_SHOCKED/{frame:04d}.jpg"
+    },
+    {
+      "name": "EXPRESSION_SLIGHT_SMILE",
+      "fps": 10,
+      "count": 64,
+      "frame_url_template": "/assets/EXPRESSION_SLIGHT_SMILE/{frame:04d}.jpg"
+    },
+    {
+      "name": "EXPRESSION_SMILE_BIG",
+      "fps": 10,
+      "count": 162,
+      "frame_url_template": "/assets/EXPRESSION_SMILE_BIG/{frame:04d}.jpg"
+    },
+    {
+      "name": "EXPRESSION_STARS",
+      "fps": 10,
+      "count": 137,
+      "frame_url_template": "/assets/EXPRESSION_STARS/{frame:04d}.jpg"
+    },
+    {
+      "name": "LAVA",
+      "fps": 10,
+      "count": 831,
+      "frame_url_template": "/assets/LAVA/{frame:04d}.jpg"
+    },
+    {
+      "name": "LOOK_LEFT_L1",
+      "fps": 10,
+      "count": 125,
+      "frame_url_template": "/assets/LOOK_LEFT_L1/{frame:04d}.jpg"
+    },
+    {
+      "name": "LOOK_LEFT_L2",
+      "fps": 10,
+      "count": 172,
+      "frame_url_template": "/assets/LOOK_LEFT_L2/{frame:04d}.jpg"
+    },
+    {
+      "name": "LOOK_LEFT_L3",
+      "fps": 10,
+      "count": 232,
+      "frame_url_template": "/assets/LOOK_LEFT_L3/{frame:04d}.jpg"
+    },
+    {
+      "name": "LOOK_SLIGHT_DOWN",
+      "fps": 10,
+      "count": 97,
+      "frame_url_template": "/assets/LOOK_SLIGHT_DOWN/{frame:04d}.jpg"
+    },
+    {
+      "name": "LOOK_SLIGHT_LEFT",
+      "fps": 10,
+      "count": 68,
+      "frame_url_template": "/assets/LOOK_SLIGHT_LEFT/{frame:04d}.jpg"
+    },
+    {
+      "name": "LOOK_SLIGHT_RIGHT",
+      "fps": 10,
+      "count": 84,
+      "frame_url_template": "/assets/LOOK_SLIGHT_RIGHT/{frame:04d}.jpg"
+    },
+    {
+      "name": "LOOK_SWEEP_BOTTOM",
+      "fps": 10,
+      "count": 114,
+      "frame_url_template": "/assets/LOOK_SWEEP_BOTTOM/{frame:04d}.jpg"
+    },
+    {
+      "name": "LOOK_SWEEP_LEFT",
+      "fps": 10,
+      "count": 185,
+      "frame_url_template": "/assets/LOOK_SWEEP_LEFT/{frame:04d}.jpg"
+    },
+    {
+      "name": "LOOK_SWEEP_TOPRIGHT",
+      "fps": 10,
+      "count": 111,
+      "frame_url_template": "/assets/LOOK_SWEEP_TOPRIGHT/{frame:04d}.jpg"
+    },
+    {
+      "name": "OCEAN",
+      "fps": 10,
+      "count": 480,
+      "frame_url_template": "/assets/OCEAN/{frame:04d}.jpg"
+    },
+    {
+      "name": "SIRENS",
+      "fps": 10,
+      "count": 232,
+      "frame_url_template": "/assets/SIRENS/{frame:04d}.jpg"
+    },
+    {
+      "name": "SLEEP_AWAKE",
+      "fps": 10,
+      "count": 281,
+      "frame_url_template": "/assets/SLEEP_AWAKE/{frame:04d}.jpg"
+    },
+    {
+      "name": "SLEEP_CHECK",
+      "fps": 10,
+      "count": 103,
+      "frame_url_template": "/assets/SLEEP_CHECK/{frame:04d}.jpg"
+    },
+    {
+      "name": "SLEEP_DROOL",
+      "fps": 10,
+      "count": 209,
+      "frame_url_template": "/assets/SLEEP_DROOL/{frame:04d}.jpg"
+    },
+    {
+      "name": "SLEEP_START",
+      "fps": 10,
+      "count": 85,
+      "frame_url_template": "/assets/SLEEP_START/{frame:04d}.jpg"
+    },
+    {
+      "name": "SLEEP_ZZZ",
+      "fps": 10,
+      "count": 242,
+      "frame_url_template": "/assets/SLEEP_ZZZ/{frame:04d}.jpg"
+    },
+    {
+      "name": "SPOTLIGHTS",
+      "fps": 10,
+      "count": 334,
+      "frame_url_template": "/assets/SPOTLIGHTS/{frame:04d}.jpg"
+    },
+    {
+      "name": "THERMOMETER_COOLER",
+      "fps": 10,
+      "count": 180,
+      "frame_url_template": "/assets/THERMOMETER_COOLER/{frame:04d}.jpg"
+    },
+    {
+      "name": "THERMOMETER_HOTTER",
+      "fps": 10,
+      "count": 186,
+      "frame_url_template": "/assets/THERMOMETER_HOTTER/{frame:04d}.jpg"
+    },
+    {
+      "name": "WORKING",
+      "fps": 10,
+      "count": 182,
+      "frame_url_template": "/assets/WORKING/{frame:04d}.jpg"
+    }
+  ]
+}

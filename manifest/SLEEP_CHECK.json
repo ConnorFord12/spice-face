@@ -1,0 +1,6 @@
+{
+  "name": "SLEEP_CHECK",
+  "fps": 10,
+  "count": 103,
+  "frame_url_template": "/assets/SLEEP_CHECK/{frame:04d}.jpg"
+}

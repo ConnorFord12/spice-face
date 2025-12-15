@@ -1,0 +1,6 @@
+{
+  "name": "LOOK_SWEEP_TOPRIGHT",
+  "fps": 10,
+  "count": 111,
+  "frame_url_template": "/assets/LOOK_SWEEP_TOPRIGHT/{frame:04d}.jpg"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "OCEAN",
+  "fps": 10,
+  "count": 480,
+  "frame_url_template": "/assets/OCEAN/{frame:04d}.jpg"
+}

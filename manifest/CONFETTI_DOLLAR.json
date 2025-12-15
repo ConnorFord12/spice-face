@@ -1,0 +1,6 @@
+{
+  "name": "CONFETTI_DOLLAR",
+  "fps": 10,
+  "count": 124,
+  "frame_url_template": "/assets/CONFETTI_DOLLAR/{frame:04d}.jpg"
+}

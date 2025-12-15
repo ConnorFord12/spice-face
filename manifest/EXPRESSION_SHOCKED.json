@@ -1,0 +1,6 @@
+{
+  "name": "EXPRESSION_SHOCKED",
+  "fps": 10,
+  "count": 88,
+  "frame_url_template": "/assets/EXPRESSION_SHOCKED/{frame:04d}.jpg"
+}

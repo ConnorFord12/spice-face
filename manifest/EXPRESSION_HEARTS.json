@@ -1,0 +1,6 @@
+{
+  "name": "EXPRESSION_HEARTS",
+  "fps": 10,
+  "count": 156,
+  "frame_url_template": "/assets/EXPRESSION_HEARTS/{frame:04d}.jpg"
+}

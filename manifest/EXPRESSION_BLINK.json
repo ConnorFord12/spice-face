@@ -1,0 +1,6 @@
+{
+  "name": "EXPRESSION_BLINK",
+  "fps": 10,
+  "count": 47,
+  "frame_url_template": "/assets/EXPRESSION_BLINK/{frame:04d}.jpg"
+}

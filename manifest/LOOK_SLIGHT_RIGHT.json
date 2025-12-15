@@ -1,0 +1,6 @@
+{
+  "name": "LOOK_SLIGHT_RIGHT",
+  "fps": 10,
+  "count": 84,
+  "frame_url_template": "/assets/LOOK_SLIGHT_RIGHT/{frame:04d}.jpg"
+}

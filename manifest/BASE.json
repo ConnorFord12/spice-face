@@ -1,0 +1,6 @@
+{
+  "name": "BASE",
+  "fps": 10,
+  "count": 1,
+  "frame_url_template": "/assets/BASE/{frame:04d}.jpg"
+}

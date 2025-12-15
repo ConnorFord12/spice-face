@@ -1,0 +1,6 @@
+{
+  "name": "SLEEP_DROOL",
+  "fps": 10,
+  "count": 209,
+  "frame_url_template": "/assets/SLEEP_DROOL/{frame:04d}.jpg"
+}

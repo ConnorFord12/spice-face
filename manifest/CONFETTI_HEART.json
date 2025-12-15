@@ -1,0 +1,6 @@
+{
+  "name": "CONFETTI_HEART",
+  "fps": 10,
+  "count": 111,
+  "frame_url_template": "/assets/CONFETTI_HEART/{frame:04d}.jpg"
+}

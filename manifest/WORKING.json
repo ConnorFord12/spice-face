@@ -1,0 +1,6 @@
+{
+  "name": "WORKING",
+  "fps": 10,
+  "count": 182,
+  "frame_url_template": "/assets/WORKING/{frame:04d}.jpg"
+}

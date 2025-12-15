@@ -1,0 +1,6 @@
+{
+  "name": "SLEEP_ZZZ",
+  "fps": 10,
+  "count": 242,
+  "frame_url_template": "/assets/SLEEP_ZZZ/{frame:04d}.jpg"
+}

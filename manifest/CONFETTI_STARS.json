@@ -1,0 +1,6 @@
+{
+  "name": "CONFETTI_STARS",
+  "fps": 10,
+  "count": 229,
+  "frame_url_template": "/assets/CONFETTI_STARS/{frame:04d}.jpg"
+}

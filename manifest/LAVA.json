@@ -1,0 +1,6 @@
+{
+  "name": "LAVA",
+  "fps": 10,
+  "count": 831,
+  "frame_url_template": "/assets/LAVA/{frame:04d}.jpg"
+}

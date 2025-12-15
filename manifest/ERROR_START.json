@@ -1,0 +1,6 @@
+{
+  "name": "ERROR_START",
+  "fps": 10,
+  "count": 63,
+  "frame_url_template": "/assets/ERROR_START/{frame:04d}.jpg"
+}

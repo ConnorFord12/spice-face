@@ -1,0 +1,6 @@
+{
+  "name": "EXPRESSION_CONFETTI",
+  "fps": 10,
+  "count": 143,
+  "frame_url_template": "/assets/EXPRESSION_CONFETTI/{frame:04d}.jpg"
+}

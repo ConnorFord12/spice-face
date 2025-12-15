@@ -1,0 +1,6 @@
+{
+  "name": "SPOTLIGHTS",
+  "fps": 10,
+  "count": 334,
+  "frame_url_template": "/assets/SPOTLIGHTS/{frame:04d}.jpg"
+}

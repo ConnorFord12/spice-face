@@ -1,0 +1,6 @@
+{
+  "name": "THERMOMETER_COOLER",
+  "fps": 10,
+  "count": 180,
+  "frame_url_template": "/assets/THERMOMETER_COOLER/{frame:04d}.jpg"
+}

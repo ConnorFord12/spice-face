@@ -1,0 +1,6 @@
+{
+  "name": "CROWN_SMILE",
+  "fps": 10,
+  "count": 230,
+  "frame_url_template": "/assets/CROWN_SMILE/{frame:04d}.jpg"
+}
